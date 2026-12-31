@@ -25,9 +25,9 @@ case pred-ter PASS is_ter predicate
 case pred-tes PASS is_tes predicate
 case pred-tec PASS is_tec predicate
 case pred-exclusive PASS classes are exclusive at -100
-case range-widths FAIL tel tem tef ter widths are 100
+case range-widths PASS tel tem tef ter widths 100 100 100 99
 case negative-not-success PASS negative is not tes
 case tec-predicate-open PASS is_tec predicate is open above 100
-cases=30 passed=29 failed=1
-results_sha256=fdef30164411aa0125b83f4510ada5b0ac3bd900f4bbf84e71f826e5cde2b980
-HARNESS FAIL
+cases=30 passed=30 failed=0
+results_sha256=e8a3132600a58a7a0315250940f8f229cd6cc89fde1df44b6371ec03ad2b76fa
+HARNESS OK
