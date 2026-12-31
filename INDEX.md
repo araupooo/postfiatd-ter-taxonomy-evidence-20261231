@@ -11,4 +11,4 @@ Pinned upstream commit: 0085a1ff885d6a446369cf73a4430f75af22be55
 | tes is zero | tes-zero | tes | include/xrpl/protocol/TER.h |
 | tec low boundary 100 | tec-low | tec | include/xrpl/protocol/TER.h |
 | values 1 to 99 unclassified | gap-1-99 | none | model |
-| negative class widths are 100 | range-widths | [100, 100, 100, 100] | model |
+| negative class widths 100 100 100 99 | range-widths | [100, 100, 100, 99] | model |
