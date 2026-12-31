@@ -1,0 +1,33 @@
+case tel-low PASS tel low boundary -399
+case tel-high PASS tel high boundary -300
+case tem-low PASS tem low boundary -299
+case tem-high PASS tem high boundary -200
+case tef-low PASS tef low boundary -199
+case tef-high PASS tef high boundary -100
+case ter-low PASS ter low boundary -99
+case ter-high PASS ter high boundary -1
+case tes-zero PASS tes is zero
+case tec-low PASS tec low boundary 100
+case tec-high PASS tec high boundary 255
+case gap-1-99 PASS values 1 to 99 unclassified
+case below-tel PASS below tel unclassified
+case above-tec-model PASS above 255 unclassified in model range
+case code-tel PASS telLOCAL_ERROR value
+case code-tem PASS temMALFORMED value
+case code-tef PASS tefFAILURE value
+case code-ter PASS terRETRY value
+case code-tes PASS tesSUCCESS value
+case code-tec PASS tecCLAIM value
+case pred-tel PASS is_tel predicate
+case pred-tem PASS is_tem predicate
+case pred-tef PASS is_tef predicate
+case pred-ter PASS is_ter predicate
+case pred-tes PASS is_tes predicate
+case pred-tec PASS is_tec predicate
+case pred-exclusive PASS classes are exclusive at -100
+case range-widths FAIL tel tem tef ter widths are 100
+case negative-not-success PASS negative is not tes
+case tec-predicate-open PASS is_tec predicate is open above 100
+cases=30 passed=29 failed=1
+results_sha256=fdef30164411aa0125b83f4510ada5b0ac3bd900f4bbf84e71f826e5cde2b980
+HARNESS FAIL
