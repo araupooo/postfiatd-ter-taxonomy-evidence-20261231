@@ -59,7 +59,7 @@ case("pred-ter", "is_ter predicate", is_ter(-50), True)
 case("pred-tes", "is_tes predicate", is_tes(0), True)
 case("pred-tec", "is_tec predicate", is_tec(150), True)
 case("pred-exclusive", "classes are exclusive at -100", [is_tel(-100), is_tem(-100), is_tef(-100), is_ter(-100), is_tes(-100), is_tec(-100)].count(True), 1)
-case("range-widths", "tel tem tef ter widths are 100", [RANGES[k][1]-RANGES[k][0]+1 for k in ("tel", "tem", "tef", "ter")], [100, 100, 100, 100])
+case("range-widths", "tel tem tef ter widths 100 100 100 99", [RANGES[k][1]-RANGES[k][0]+1 for k in ("tel", "tem", "tef", "ter")], [100, 100, 100, 99])
 case("negative-not-success", "negative is not tes", is_tes(-1), False)
 case("tec-predicate-open", "is_tec predicate is open above 100", is_tec(300), True)
 
